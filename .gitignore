@@ -20,7 +20,7 @@ temp/
 
 # Ignore build artifacts
 dist/
-
+LinkedIn/
 out/
 
 obj/
