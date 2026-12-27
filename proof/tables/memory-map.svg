@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="561" viewBox="0 0 960 561" role="img" aria-labelledby="title desc">
+<title id="title">SoC address map</title>
+<desc id="desc">0x0000_0000 - 0x0000_FFFF / Unified BRAM / Firmware, data, .bss, stack. 0x0200_0000 - 0x0200_FFFF / CLINT / msip, 64-bit mtimecmp, 64-bit mtime. 0x0C00_0000 - 0x0C3F_FFFF / PLIC / Priority, pending, enable, threshold, claim/complete. 0x1000_0000 - 0x1000_000F / UART / TX, RX, status registers. 0x1000_1000 - 0x1000_100F / QSPI reader / Flash address, byte data, control/status, peripheral ID. 0x1000_2000 - 0x1000_201F / DMA / Source, destination, length, control, status, progress, ID, remaining bytes. 0x8000_0000 onward / DDR3 / Application image and runtime memory in the Arty S7 DDR throughput profile. 0x8200_0000 onward / DDR3 WAD region / Uploaded DOOM IWAD handoff/data region in the DDR profile</desc>
+<defs><linearGradient id="head" x2="1" y2="0"><stop stop-color="#50e6ff" stop-opacity=".18"/><stop offset="1" stop-color="#09152b" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="559" rx="18" fill="#09152b" stroke="#283f60" opacity="1"/>
+<rect x="2" y="2" width="956" height="66" rx="16" fill="url(#head)" stroke="none" opacity="1"/>
+<path d="M27 66H933" fill="none" stroke="#283f60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29 19v5m0 20v5" fill="none" stroke="#50e6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 25h5m20 0h5" fill="none" stroke="#50e6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 19v5m0 20v5" fill="none" stroke="#50e6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 34h5m20 0h5" fill="none" stroke="#50e6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 19v5m0 20v5" fill="none" stroke="#50e6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 43h5m20 0h5" fill="none" stroke="#50e6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="26" y="22" width="24" height="24" rx="4" fill="#09152b" stroke="#50e6ff" opacity="1"/>
+<rect x="33" y="29" width="10" height="10" rx="2" fill="#50e6ff" stroke="none" opacity="1"/>
+<text x="72" y="43" fill="#f6f9ff" text-anchor="start" font-size="27" font-weight="700" font-family="Arial, Helvetica, sans-serif">SoC address map</text>
+<text x="930" y="41" fill="#50e6ff" text-anchor="end" font-size="19" font-weight="700" font-family="Consolas, monospace">BYTE ADDRESSES</text>
+<text x="42" y="99" fill="#9bb1cf" text-anchor="start" font-size="16" font-weight="700" font-family="Arial, Helvetica, sans-serif">ADDRESS RANGE</text>
+<text x="388" y="99" fill="#9bb1cf" text-anchor="start" font-size="16" font-weight="700" font-family="Arial, Helvetica, sans-serif">DEVICE</text>
+<text x="610" y="99" fill="#9bb1cf" text-anchor="start" font-size="16" font-weight="700" font-family="Arial, Helvetica, sans-serif">REGISTERS OR DATA</text>
+<rect x="18" y="115" width="924" height="50" rx="8" fill="#11223e" stroke="none" opacity="1"/>
+<rect x="24" y="125" width="4" height="30" rx="2" fill="#5df5ba" stroke="none" opacity="1"/>
+<text x="42" y="147" fill="#5df5ba" text-anchor="start" font-size="20" font-weight="700" font-family="Consolas, monospace">0x0000_0000 - 0x0000_FFFF</text>
+<text x="388" y="147" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Unified BRAM</text>
+<text x="610" y="147" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Firmware, data, .bss and stack</text>
+<rect x="24" y="178" width="4" height="30" rx="2" fill="#baa2ff" stroke="none" opacity="1"/>
+<text x="42" y="200" fill="#baa2ff" text-anchor="start" font-size="20" font-weight="700" font-family="Consolas, monospace">0x0200_0000 - 0x0200_FFFF</text>
+<text x="388" y="200" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">CLINT</text>
+<text x="610" y="200" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">msip, mtimecmp and mtime</text>
+<rect x="18" y="221" width="924" height="50" rx="8" fill="#11223e" stroke="none" opacity="1"/>
+<rect x="24" y="231" width="4" height="30" rx="2" fill="#baa2ff" stroke="none" opacity="1"/>
+<text x="42" y="253" fill="#baa2ff" text-anchor="start" font-size="20" font-weight="700" font-family="Consolas, monospace">0x0C00_0000 - 0x0C3F_FFFF</text>
+<text x="388" y="253" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">PLIC</text>
+<text x="610" y="253" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">External interrupt control</text>
+<rect x="24" y="284" width="4" height="30" rx="2" fill="#50e6ff" stroke="none" opacity="1"/>
+<text x="42" y="306" fill="#50e6ff" text-anchor="start" font-size="20" font-weight="700" font-family="Consolas, monospace">0x1000_0000 - 0x1000_000F</text>
+<text x="388" y="306" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">UART</text>
+<text x="610" y="306" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">TX, RX and status</text>
+<rect x="18" y="327" width="924" height="50" rx="8" fill="#11223e" stroke="none" opacity="1"/>
+<rect x="24" y="337" width="4" height="30" rx="2" fill="#50e6ff" stroke="none" opacity="1"/>
+<text x="42" y="359" fill="#50e6ff" text-anchor="start" font-size="20" font-weight="700" font-family="Consolas, monospace">0x1000_1000 - 0x1000_100F</text>
+<text x="388" y="359" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">QSPI reader</text>
+<text x="610" y="359" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Flash data and control</text>
+<rect x="24" y="390" width="4" height="30" rx="2" fill="#50e6ff" stroke="none" opacity="1"/>
+<text x="42" y="412" fill="#50e6ff" text-anchor="start" font-size="20" font-weight="700" font-family="Consolas, monospace">0x1000_2000 - 0x1000_201F</text>
+<text x="388" y="412" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">DMA</text>
+<text x="610" y="412" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Transfer and status registers</text>
+<rect x="18" y="433" width="924" height="50" rx="8" fill="#11223e" stroke="none" opacity="1"/>
+<rect x="24" y="443" width="4" height="30" rx="2" fill="#ffca70" stroke="none" opacity="1"/>
+<text x="42" y="465" fill="#ffca70" text-anchor="start" font-size="20" font-weight="700" font-family="Consolas, monospace">0x8000_0000 onward</text>
+<text x="388" y="465" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">DDR3</text>
+<text x="610" y="465" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Program and runtime memory</text>
+<rect x="24" y="496" width="4" height="30" rx="2" fill="#ffca70" stroke="none" opacity="1"/>
+<text x="42" y="518" fill="#ffca70" text-anchor="start" font-size="20" font-weight="700" font-family="Consolas, monospace">0x8200_0000 onward</text>
+<text x="388" y="518" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">DDR3 WAD region</text>
+<text x="610" y="518" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">DOOM IWAD in the DDR build</text>
+</svg>

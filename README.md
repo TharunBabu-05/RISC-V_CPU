@@ -74,7 +74,16 @@
 
 </div>
 
+<div align="center">
+  <img src="architecture_animated.svg" alt="Animated architecture diagram" width="96%">
+</div>
+
 The DOOM port runs from DDR3 on a **separate experimental throughput bitstream**. The CPU remains at 25 MHz; its limited dual-issue mode is not a general two-wide pipeline. The game image is rendered at 320x200 inside the CPU, sampled to an RGB332 stream, and displayed in a Python window on the laptop. The viewer uses the board's onboard USB-UART connection; it is **not ANSI graphics in PuTTY** and does not require the CP2102 adapter.
+
+![DOOM viewer results on the board, from about 4.6 FPS at 80 × 50 to 2.2 FPS at 160 × 100](proof/tables/doom-profile.svg)
+
+<details>
+<summary>Viewer source, stream formats and resolution settings</summary>
 
 | Display / link | Current profile |
 | :--- | :--- |
@@ -84,9 +93,13 @@ The DOOM port runs from DDR3 on a **separate experimental throughput bitstream**
 | Resolution | 80x50 baseline; configurable detail profile up to 200x150 sampled from the 320x200 engine framebuffer |
 | Board measurements | About 4.6 FPS at 80x50, 4.2 FPS at 120x75 and 2.2 FPS at 160x100 in reported runs; 200x150 is buildable but not yet board-validated |
 
+</details>
+
 Focus the viewer window for controls: arrow keys or `W/A/S/D` move, `Ctrl`/`F` fires, `Space`/`E` uses, `Esc`/`Q` opens the menu, and `Enter` confirms.
 
 The output detail/FPS tradeoff is real: higher resolutions move and render more pixels, and 200x150 is **not** a 5-FPS or 45-FPS claim. See the full measurements and design notes in [`doom_feasibility.md`](riscv_processor_cpu/docs/doom_feasibility.md). The tracked build entry points are [`software/Makefile`](riscv_processor_cpu/phase8/software/Makefile), [`create_ddr_project.tcl`](riscv_processor_cpu/phase8/vivado/create_ddr_project.tcl), and [`build_ddr_throughput.tcl`](riscv_processor_cpu/phase8/vivado/build_ddr_throughput.tcl). Vivado projects, `.bit` files, generated `.bin` images, and the DOOM IWAD are local build/runtime inputs, not files committed to this repository.
+
+![DOOM  /  From framebuffer to laptop. Keyboard input returns to the game over the same serial link.](proof/doom-stream.svg)
 
 ### Run DOOM on the Arty S7
 
@@ -130,6 +143,12 @@ The 200x150 path is an experimental resolution setting; expect lower or scene-de
 
 ## ✨ Project Snapshot
 
+<div align="center">
+  <img src="proof/ARTY-S%26-50_FPGA.jpeg" alt="Digilent Arty S7-50 board with the Spartan-7 FPGA in the center and the USB port on the left" width="78%">
+  <br>
+  <sub><b>Digilent Arty S7-50</b> · I used this board for both the QSPI Snake build and the DDR3 DOOM build.</sub>
+</div>
+
 For a source-derived visual explanation of the CPU pipeline, FPGA SoC, firmware build,
 verification flow, and UART runtime path, open
 [`riscv_processor_cpu/docs/architecture_workflow.html`](riscv_processor_cpu/docs/architecture_workflow.html)
@@ -151,9 +170,25 @@ BRAM, while a `valid`/`ready` transaction fabric safely handles variable
 latency MMIO, DMA, MMU page-table walks and future AXI or external-memory
 bridges. This split is synthesized, timing-closed and verified on hardware.
 
+### How this design compares with other open-source RISC-V cores
+
+RISC-V specifies what instructions do. The core designer chooses how to execute them. [Ibex](https://ibex-core.readthedocs.io/en/latest/03_reference/pipeline_details.html) combines decode and execute in its default two-stage pipeline. This [RV32IM core](riscv_processor_cpu/phase8/rtl/cpu_top_soc.sv) separates fetch, decode, execute, memory and writeback into **five stages**.
+
+The two Arty S7 builds show how the same pipeline handles different memory speeds.
+
+- **Snake** runs from on-chip RAM. [PicoRV32](https://github.com/YosysHQ/picorv32#picorv32-native-memory-interface) optimizes for size and handles one transfer at a time on its native port. Here, [separate instruction and data paths](riscv_processor_cpu/phase8/rtl/soc_core_txn.sv) let the CPU fetch an instruction and access local data in the same cycle. Slower peripherals use a separate bus.
+- **DOOM** runs from DDR3. Separate instruction and data caches reduce trips to external memory. The [pairing logic](riscv_processor_cpu/phase8/rtl/rv_pair_alu.sv) can issue two independent integer operations together. Loads, stores and branches issue alone.
+
+![Flash configuration, CRC-32 validation, UART recovery and interactive Snake in PuTTY](proof/tables/boot.svg)
+
+<details>
+<summary>Power-on boot, integrity, recovery and application</summary>
+
 | POWER-ON BOOT | INTEGRITY | RECOVERY | APPLICATION |
 | :---: | :---: | :---: | :---: |
 | QSPI configuration flash | Header + size + entry + CRC-32 | Flow-controlled UART upload | Interactive Snake in PuTTY |
+
+</details>
 
 ```text
 ┌──────────────────────────────────────────────────────────────────────┐
@@ -179,9 +214,7 @@ bridges. This split is synthesized, timing-closed and verified on hardware.
               └─────────────────────────────────────┘
 ```
 
-<div align="center">
-  <img src="architecture_animated.svg" alt="Animated architecture diagram" width="96%">
-</div>
+![Snake boot and DOOM frame delivery](proof/paths.svg)
 
 ## 🌐 Multi-FPGA Portability
 
@@ -249,6 +282,11 @@ flowchart TB
     class AMD,INTEL,LATTICE,MICROCHIP,OSS vendor
 ```
 
+![The CPU and SoC stay the same. The board adapter handles clocking, reset and pins.](proof/tables/fpga-layers.svg)
+
+<details>
+<summary>Source links and board-specific responsibilities</summary>
+
 | Layer | Source | Responsibility | Changes between boards? |
 | :--- | :--- | :--- | :---: |
 | **CPU architecture** | [`cpu_top_soc.sv`](riscv_processor_cpu/phase8/rtl/cpu_top_soc.sv) | RV32IM pipeline, hazards, forwarding, CSR/traps and memory buses | **No** |
@@ -257,7 +295,14 @@ flowchart TB
 | **Board adapter** | Board-specific top + constraints | PLL/MMCM, startup primitive, pinout, I/O voltage and configuration flash access | **Yes** |
 | **Reference adapter** | [`soc_top`](riscv_processor_cpu/phase8/rtl/soc_top.sv) | Arty S7 Clocking Wizard, `STARTUPE2`, reset polarity and LEDs | Arty only |
 
+</details>
+
 ### FPGA Ecosystem Matrix
+
+![Arty S7 is the tested target. Intel, Lattice and Microchip targets need board-specific integration.](proof/tables/fpga-targets.svg)
+
+<details>
+<summary>All FPGA families, build tools and board requirements</summary>
 
 | FPGA ecosystem | Example families | Build flow | Required board layer | Project status |
 | :--- | :--- | :--- | :--- | :---: |
@@ -267,11 +312,18 @@ flowchart TB
 | **Microchip FPGA** | PolarFire, IGLOO2, SmartFusion2 | Libero SoC + PDC | CCC clock block, reset and pin constraints | Integration path |
 | **Other FPGA families** | Any device with sufficient LUTs, registers and RAM | Vendor or open-source tools | Thin wrapper matching that device's primitives | Architecture ready |
 
+</details>
+
 “RTL ready” means the vendor-neutral design boundary is available. It does not
 claim timing closure or board execution until that family has been synthesized
 and tested.
 
 ### Portable Build Contract
+
+![SoC defaults include a 25 MHz clock, 115,200 baud, 64 KiB of memory and fast local instruction and data paths](proof/tables/parameters.svg)
+
+<details>
+<summary>Copy parameter names and defaults</summary>
 
 | Parameter | Default | What it controls |
 | :--- | ---: | :--- |
@@ -282,6 +334,8 @@ and tested.
 | `FAST_LOCAL_IMEM` | `1` | One-cycle BRAM instruction TCM instead of transactional fetch |
 | `FAST_LOCAL_DMEM` | `1` | One-cycle BRAM data TCM; MMIO/external accesses remain transactional |
 | `PORTABLE_BUILD` | Defined by the new project | Removes Xilinx-only `clk_wiz_0` and `STARTUPE2` dependencies |
+
+</details>
 
 The shared source list is maintained in
 [`portable_soc.f`](riscv_processor_cpu/phase8/rtl/portable_soc.f). Inferred RAM
@@ -322,6 +376,11 @@ integration, not a claim that its external-memory PHY is portable.
 
 ## 🏆 What Is Working Now
 
+![Implemented pipeline, privilege, bus, boot and DDR features, with separate floating-point and vector research](proof/tables/features.svg)
+
+<details>
+<summary>All 24 features, implementation notes and test status</summary>
+
 | Layer | Status | Notes |
 | :--- | :---: | :--- |
 | RV32I base integer ISA | ✅ | Arithmetic, branches, loads/stores, jumps, immediates |
@@ -348,6 +407,8 @@ integration, not a claim that its external-memory PHY is portable.
 | ISA compliance (riscv-tests) | ✅ | All applicable official tests pass: 66/66 FPGA, 77/77 research, 11/11 FPGA + FPU; zero N/A |
 | Formal verification (riscv-formal) | ✅ | 52/52 checks pass on the FPGA core: every RV32IM instruction proven against the ISA model |
 | F extension / RVV subset | ✅ | IEEE-754 RV32F unit and RVV 1.0 integer subset in the research core (not in the FPGA build) |
+
+</details>
 
 ---
 
@@ -395,6 +456,11 @@ the separate DDR-throughput project's resource or timing reports.
   <img src="proof/vivado_synthesis_design_runs_3.png" alt="Vivado Design Runs: final transaction-bus and TCM synth_1 and impl_1 resource usage" width="96%">
 </div>
 
+![Implemented FPGA utilization, 23.44% of LUTs, 7.97% of flip-flops, 42.7% of block RAM and 3.3% of DSP slices](proof/tables/resources.svg)
+
+<details>
+<summary>Exact resource counts and utilization</summary>
+
 | Resource | Synthesized | Implemented | Available | Final utilization |
 | :--- | ---: | ---: | ---: | ---: |
 | Slice LUTs | 7,793 | 7,642 | 32,600 | 23.44 % |
@@ -402,11 +468,18 @@ the separate DDR-throughput project's resource or timing reports.
 | Block RAM tiles | 32 | 32 | 75 | 42.7 % |
 | DSP slices | 4 | 4 | 120 | 3.3 % |
 
+</details>
+
 ### Implementation — all timing constraints met
 
 <div align="center">
   <img src="proof/vivado_implementation_timing_met_3.png" alt="Final Vivado timing summary: transaction-bus and TCM design meets every timing constraint" width="96%">
 </div>
+
+![All timing checks passed with positive slack for setup, hold and pulse width](proof/tables/timing.svg)
+
+<details>
+<summary>Timing report with endpoint counts</summary>
 
 | Check | Worst slack | Total negative slack | Failing endpoints |
 | :--- | ---: | ---: | ---: |
@@ -414,11 +487,18 @@ the separate DDR-throughput project's resource or timing reports.
 | Hold | **+0.021 ns** | 0.000 ns | 0 / 16,136 |
 | Pulse width | +16.667 ns | 0.000 ns | 0 / 5,270 |
 
+</details>
+
 ### Implementation power
 
 <div align="center">
   <img src="proof/vivado_implementation_power_3.png" alt="Vivado implemented-design power report showing 0.215 watts total on-chip power" width="96%">
 </div>
+
+![Vivado estimated 0.215 W total, split between 0.142 W dynamic and 0.073 W static power](proof/tables/power.svg)
+
+<details>
+<summary>Power and temperature estimates</summary>
 
 | Measurement | Result |
 | :--- | ---: |
@@ -428,13 +508,22 @@ the separate DDR-throughput project's resource or timing reports.
 | Junction temperature | 26.1 C |
 | Thermal margin | 58.9 C |
 
+</details>
+
 ### Before vs after the timing fix
+
+![The timing fix took worst slack from −61.314 ns to +2.828 ns, eliminating all 51 failing endpoints](proof/tables/timing-fix.svg)
+
+<details>
+<summary>Compare timing and LUT counts before and after the fix</summary>
 
 | | Before | After |
 | :--- | :---: | :---: |
 | Worst negative slack @ 25 MHz | **−61.314 ns** (51 failing endpoints) | **+2.828 ns** (0 failing) |
 | Slice LUTs | 9,683 | 7,642 after implementation |
 | Timing status | Constraints **not** met | All constraints met |
+
+</details>
 
 ---
 
@@ -468,6 +557,15 @@ This is the first game running on the processor.
 
 ### CPU Pipeline
 
+![Four independent ADD instructions moving through five stages](proof/pipeline.gif)
+
+*Each row follows one instruction. This ideal single-issue example assumes no stalls or branch redirects.*
+
+![Fetch, decode, execute, access memory and write back the result](proof/tables/pipeline.svg)
+
+<details>
+<summary>Full pipeline stage descriptions</summary>
+
 | Stage | Purpose |
 | :---: | :--- |
 | **IF** | Fetch instruction from BRAM using the program counter |
@@ -475,6 +573,8 @@ This is the first game running on the processor.
 | **EX** | ALU operations, branch resolution, jump target generation, mul/div issue |
 | **MEM** | Data memory and memory-mapped peripheral access |
 | **WB** | Register file writeback and retirement |
+
+</details>
 
 The verified base SoC uses a conventional in-order five-stage pipeline. A
 separate Arty S7 DDR-throughput profile adds an **8 KiB instruction cache** and
@@ -491,6 +591,11 @@ five-stage TCM design.
 
 ### SoC Memory Map
 
+![On-chip RAM starts at 0x0000_0000, UART at 0x1000_0000 and DDR3 at 0x8000_0000](proof/tables/memory-map.svg)
+
+<details>
+<summary>Copy memory addresses and register descriptions</summary>
+
 | Address Range | Device | Description |
 | :--- | :--- | :--- |
 | `0x0000_0000` - `0x0000_FFFF` | Unified BRAM | Firmware, data, `.bss`, stack |
@@ -501,6 +606,8 @@ five-stage TCM design.
 | `0x1000_2000` - `0x1000_201F` | DMA | Source, destination, length, control, status, progress, ID, remaining bytes |
 | `0x8000_0000` onward | DDR3 | Application image and runtime memory in the Arty S7 DDR throughput profile |
 | `0x8200_0000` onward | DDR3 WAD region | Uploaded DOOM IWAD handoff/data region in the DDR profile |
+
+</details>
 
 ### DMA Data Movement
 
@@ -518,6 +625,8 @@ Completion and errors are sticky, invalid addresses terminate instead of
 hanging, and interrupt-enabled transfers arrive through PLIC source ID 5.
 Bare-metal helpers are provided in
 [`dma.h`](riscv_processor_cpu/phase8/software/dma.h).
+
+![DMA  /  Sending a buffer without polling each byte. With interrupts enabled, completion reaches the CPU through PLIC source 5.](proof/dma-uart.svg)
 
 ### FPGA Top Level
 
@@ -679,6 +788,8 @@ Arty S7 configuration flash. The Boot ROM validates an `RVF1` image stored at
 flash offset `0x0040_0000`, copies it to BRAM at `0x0000_4000`, checks CRC-32,
 and starts it automatically. Invalid or missing firmware enters UART recovery.
 
+![QSPI  /  What happens at reset. If validation fails, the Boot ROM waits for a firmware upload over UART.](proof/flash-boot.svg)
+
 Before your one-time Vivado synthesis, install the Boot ROM:
 
 ```powershell
@@ -786,6 +897,11 @@ When directly replacing `firmware.vmem` or installing a new bootloader:
 
 ### 4. PuTTY Setup
 
+![Serial console example using COM4 at 115200 baud, 8N1, no flow control, local echo and line editing off](proof/tables/serial.svg)
+
+<details>
+<summary>PuTTY settings in text</summary>
+
 | Setting | Value |
 | :--- | :--- |
 | Connection | Serial |
@@ -799,9 +915,16 @@ When directly replacing `firmware.vmem` or installing a new bootloader:
 | Local line editing | Force off |
 | Window size | 80 x 25 or larger |
 
+</details>
+
 ---
 
 ## 🎯 Firmware Programs
+
+![Make targets for Hello World, Snake, UART upload, QSPI installation and the DDR3 DOOM viewer](proof/tables/firmware.svg)
+
+<details>
+<summary>Firmware source links and copyable build commands</summary>
 
 | Firmware | Source | Command | Purpose |
 | :--- | :--- | :--- | :--- |
@@ -811,7 +934,14 @@ When directly replacing `firmware.vmem` or installing a new bootloader:
 | QSPI-persistent Snake | [`snake.c`](riscv_processor_cpu/phase8/software/snake.c) | `make flash_image`, then `make qspi_mcs` | Automatic CRC-checked boot after power-on |
 | DDR DOOM | [`doom_board.c`](riscv_processor_cpu/phase8/software/doom_board.c), [`doom_viewer.py`](riscv_processor_cpu/phase8/software/doom_viewer.py) | `make ddr_throughput_upload PORT=COM4 UPLOAD_DELAY=0`, then `make ddr_doom_view PORT=COM4 DDR_BAUD=921600` | DDR-loaded game, RGB332 frames in the Python graphical viewer |
 
+</details>
+
 Snake controls:
+
+![Move with W, A, S and D. Q quits and R retries after game over.](proof/tables/controls.svg)
+
+<details>
+<summary>Snake controls in text</summary>
 
 | Key | Action |
 | :---: | :--- |
@@ -822,9 +952,29 @@ Snake controls:
 | `Q` | Quit |
 | `R` | Retry after game over |
 
+</details>
+
 ---
 
 ## 🧪 Verification And Testing
+
+![Test instruction behavior, flash recovery and DDR throughput using the linked references below](proof/tables/test-guide.svg)
+
+<details>
+<summary>Open the ISA, formal, boot and performance references</summary>
+
+| What do you want to check? | Start here |
+| :--- | :--- |
+| Instruction behavior | [ISA test suites](riscv_processor_cpu/docs/phase5_compliance.md) and [bounded formal checks](riscv_processor_cpu/docs/phase5_formal_verification.md) |
+| Flash boot and recovery | [Boot regression targets](riscv_processor_cpu/phase8/tb/Makefile) including corrupt firmware |
+| DDR throughput | [Performance notes](riscv_processor_cpu/docs/doom_feasibility.md) covering simulation and board measurements |
+
+</details>
+
+![Recorded results for unit tests, ISA suites, bounded formal checks, UART, peripherals, boot and hardware](proof/tables/verification.svg)
+
+<details>
+<summary>Full results, testbench names and copyable commands</summary>
 
 | Layer | Command | Result |
 | :--- | :--- | :--- |
@@ -841,6 +991,8 @@ Snake controls:
 | Timing closure (Vivado, 25 MHz) | — | Transaction-bus + TCM build: WNS +2.828 ns, WHS +0.021 ns, 0 failing endpoints |
 | FPGA bitstream | Vivado 2020.2 | Synthesis, placement, routing and `write_bitstream` complete with 0 errors |
 | On the board | — | QSPI flash programmed and verified; FPGA configured; persistent Snake boot running on Arty S7-50 |
+
+</details>
 
 The verification flows found and fixed real bugs along the way, including wrong-path fetch from stale branch
 predictions, stale operands behind cache misses, `minstret` timing, UART RX collisions, PMP corner cases,
@@ -864,6 +1016,11 @@ Run the complete Phase 8 interrupt-controller suite with
 
 ## 🧰 Toolchain
 
+![Design, firmware, FPGA, simulation and formal tools, alongside alternatives for porting to other boards](proof/tables/tools.svg)
+
+<details>
+<summary>All tools and their roles</summary>
+
 | Tool | Role |
 | :--- | :--- |
 | SystemVerilog | CPU, SoC, UART, BRAM RTL |
@@ -879,6 +1036,8 @@ Run the complete Phase 8 interrupt-controller suite with
 | SymbiYosys + riscv-formal | Formal verification of the FPGA core |
 | riscv-tests | Official ISA compliance suites |
 | Python | Reference models (FPU, vector) and test runners |
+
+</details>
 
 ---
 
@@ -913,12 +1072,19 @@ timeline
 
 ## ⚡ LED Diagnostics
 
+![LD0 indicates CPU reset release, LD1 clock lock, LD2 UART transmit activity and LD3 receive activity](proof/tables/leds.svg)
+
+<details>
+<summary>LED assignments in text</summary>
+
 | LED | Meaning |
 | :---: | :--- |
 | LD0 | CPU released from reset |
 | LD1 | PLL/MMCM locked |
 | LD2 | UART TX activity |
 | LD3 | UART RX activity |
+
+</details>
 
 ---
 

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="473" viewBox="0 0 960 473" role="img" aria-labelledby="title desc">
+<title id="title">FPGA families and toolchains</title>
+<desc id="desc">AMD / Xilinx / Spartan-7, Artix-7, Kintex-7, Zynq PL, UltraScale / Vivado + XDC / Clocking Wizard/MMCM, optional STARTUPE2, pin constraints / Arty S7 verified. Intel FPGA / Cyclone, MAX 10, Arria / Quartus Prime + QSF / Intel PLL, reset synchronizer, pin assignments / RTL ready. Lattice Semiconductor / iCE40, ECP5, Certus-NX, CrossLink-NX / Radiant/Diamond or Yosys + nextpnr / Family PLL and LPF/PCF constraints / RTL ready. Microchip FPGA / PolarFire, IGLOO2, SmartFusion2 / Libero SoC + PDC / CCC clock block, reset and pin constraints / Integration path. Other FPGA families / Any device with sufficient LUTs, registers and RAM / Vendor or open-source tools / Thin wrapper matching that device&#x27;s primitives / Architecture ready</desc>
+<defs><linearGradient id="head" x2="1" y2="0"><stop stop-color="#50e6ff" stop-opacity=".18"/><stop offset="1" stop-color="#09152b" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="471" rx="18" fill="#09152b" stroke="#283f60" opacity="1"/>
+<rect x="2" y="2" width="956" height="66" rx="16" fill="url(#head)" stroke="none" opacity="1"/>
+<path d="M27 66H933" fill="none" stroke="#283f60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29 19v5m0 20v5" fill="none" stroke="#50e6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 25h5m20 0h5" fill="none" stroke="#50e6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 19v5m0 20v5" fill="none" stroke="#50e6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 34h5m20 0h5" fill="none" stroke="#50e6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 19v5m0 20v5" fill="none" stroke="#50e6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 43h5m20 0h5" fill="none" stroke="#50e6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="26" y="22" width="24" height="24" rx="4" fill="#09152b" stroke="#50e6ff" opacity="1"/>
+<rect x="33" y="29" width="10" height="10" rx="2" fill="#50e6ff" stroke="none" opacity="1"/>
+<text x="72" y="43" fill="#f6f9ff" text-anchor="start" font-size="27" font-weight="700" font-family="Arial, Helvetica, sans-serif">FPGA families and toolchains</text>
+<text x="930" y="41" fill="#50e6ff" text-anchor="end" font-size="19" font-weight="700" font-family="Consolas, monospace">BOARD SUPPORT</text>
+<rect x="18" y="79" width="924" height="73" rx="8" fill="#11223e" stroke="none" opacity="1"/>
+<rect x="24" y="89" width="4" height="53" rx="2" fill="#5df5ba" stroke="none" opacity="1"/>
+<text x="42" y="107" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">AMD / Xilinx</text>
+<text x="311" y="107" fill="#5df5ba" text-anchor="start" font-size="19" font-weight="700" font-family="Arial, Helvetica, sans-serif">Vivado + XDC</text>
+<rect x="724" y="89" width="200" height="32" rx="8" fill="#5df5ba" stroke="none" opacity="0.11"/>
+<text x="824.0" y="112" fill="#5df5ba" text-anchor="middle" font-size="18" font-weight="700" font-family="Arial, Helvetica, sans-serif">Arty S7 verified</text>
+<text x="42" y="136" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Spartan-7, Artix-7, Kintex-7, Zynq PL, UltraScale</text>
+<text x="495" y="136" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">MMCM, optional STARTUPE2, pin constraints</text>
+<rect x="24" y="165" width="4" height="53" rx="2" fill="#50e6ff" stroke="none" opacity="1"/>
+<text x="42" y="183" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Intel FPGA</text>
+<text x="311" y="183" fill="#50e6ff" text-anchor="start" font-size="19" font-weight="700" font-family="Arial, Helvetica, sans-serif">Quartus Prime + QSF</text>
+<rect x="724" y="165" width="200" height="32" rx="8" fill="#50e6ff" stroke="none" opacity="0.11"/>
+<text x="824.0" y="188" fill="#50e6ff" text-anchor="middle" font-size="18" font-weight="700" font-family="Arial, Helvetica, sans-serif">RTL ready</text>
+<text x="42" y="212" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Cyclone, MAX 10, Arria</text>
+<text x="495" y="212" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Intel PLL, reset synchronizer, pin assignments</text>
+<rect x="18" y="231" width="924" height="73" rx="8" fill="#11223e" stroke="none" opacity="1"/>
+<rect x="24" y="241" width="4" height="53" rx="2" fill="#50e6ff" stroke="none" opacity="1"/>
+<text x="42" y="259" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Lattice Semiconductor</text>
+<text x="311" y="259" fill="#50e6ff" text-anchor="start" font-size="19" font-weight="700" font-family="Arial, Helvetica, sans-serif">Radiant/Diamond or Yosys + nextpnr</text>
+<rect x="724" y="241" width="200" height="32" rx="8" fill="#50e6ff" stroke="none" opacity="0.11"/>
+<text x="824.0" y="264" fill="#50e6ff" text-anchor="middle" font-size="18" font-weight="700" font-family="Arial, Helvetica, sans-serif">RTL ready</text>
+<text x="42" y="288" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">iCE40, ECP5, Certus-NX, CrossLink-NX</text>
+<text x="495" y="288" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Family PLL and LPF/PCF constraints</text>
+<rect x="24" y="317" width="4" height="53" rx="2" fill="#ffca70" stroke="none" opacity="1"/>
+<text x="42" y="335" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Microchip FPGA</text>
+<text x="311" y="335" fill="#ffca70" text-anchor="start" font-size="19" font-weight="700" font-family="Arial, Helvetica, sans-serif">Libero SoC + PDC</text>
+<rect x="724" y="317" width="200" height="32" rx="8" fill="#ffca70" stroke="none" opacity="0.11"/>
+<text x="824.0" y="340" fill="#ffca70" text-anchor="middle" font-size="18" font-weight="700" font-family="Arial, Helvetica, sans-serif">Integration path</text>
+<text x="42" y="364" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">PolarFire, IGLOO2, SmartFusion2</text>
+<text x="495" y="364" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">CCC clock block, reset and pin constraints</text>
+<rect x="18" y="383" width="924" height="73" rx="8" fill="#11223e" stroke="none" opacity="1"/>
+<rect x="24" y="393" width="4" height="53" rx="2" fill="#baa2ff" stroke="none" opacity="1"/>
+<text x="42" y="411" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Other FPGA families</text>
+<text x="311" y="411" fill="#baa2ff" text-anchor="start" font-size="19" font-weight="700" font-family="Arial, Helvetica, sans-serif">Vendor or open-source tools</text>
+<rect x="724" y="393" width="200" height="32" rx="8" fill="#baa2ff" stroke="none" opacity="0.11"/>
+<text x="824.0" y="416" fill="#baa2ff" text-anchor="middle" font-size="18" font-weight="700" font-family="Arial, Helvetica, sans-serif">Architecture ready</text>
+<text x="42" y="440" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Any device with sufficient LUTs, registers and RAM</text>
+<text x="495" y="440" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Thin wrapper matching that device&#x27;s primitives</text>
+</svg>

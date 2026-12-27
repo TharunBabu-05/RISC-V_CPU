@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="278" viewBox="0 0 960 278" role="img" aria-labelledby="title desc">
+<title id="title">Snake controls</title>
+<desc id="desc">W / Up. A / Left. S / Down. D / Right. Q / Quit. R / Retry after game over</desc>
+<defs><linearGradient id="head" x2="1" y2="0"><stop stop-color="#ff82d1" stop-opacity=".18"/><stop offset="1" stop-color="#09152b" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="276" rx="18" fill="#09152b" stroke="#283f60" opacity="1"/>
+<rect x="2" y="2" width="956" height="66" rx="16" fill="url(#head)" stroke="none" opacity="1"/>
+<path d="M27 66H933" fill="none" stroke="#283f60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29 19v5m0 20v5" fill="none" stroke="#ff82d1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 25h5m20 0h5" fill="none" stroke="#ff82d1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 19v5m0 20v5" fill="none" stroke="#ff82d1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 34h5m20 0h5" fill="none" stroke="#ff82d1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 19v5m0 20v5" fill="none" stroke="#ff82d1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 43h5m20 0h5" fill="none" stroke="#ff82d1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="26" y="22" width="24" height="24" rx="4" fill="#09152b" stroke="#ff82d1" opacity="1"/>
+<rect x="33" y="29" width="10" height="10" rx="2" fill="#ff82d1" stroke="none" opacity="1"/>
+<text x="72" y="43" fill="#f6f9ff" text-anchor="start" font-size="27" font-weight="700" font-family="Arial, Helvetica, sans-serif">Snake controls</text>
+<text x="930" y="41" fill="#ff82d1" text-anchor="end" font-size="19" font-weight="700" font-family="Consolas, monospace">KEYBOARD   /   PuTTY</text>
+<rect x="200" y="88" width="65" height="64" rx="12" fill="#50e6ff" stroke="none" opacity="0.17"/>
+<rect x="200" y="88" width="65" height="59" rx="11" fill="#11223e" stroke="#50e6ff" opacity="1"/>
+<text x="232" y="128" fill="#50e6ff" text-anchor="middle" font-size="29" font-weight="700" font-family="Consolas, monospace">W</text>
+<text x="280" y="125" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Up</text>
+<rect x="27" y="174" width="65" height="64" rx="12" fill="#50e6ff" stroke="none" opacity="0.17"/>
+<rect x="27" y="174" width="65" height="59" rx="11" fill="#11223e" stroke="#50e6ff" opacity="1"/>
+<text x="59" y="214" fill="#50e6ff" text-anchor="middle" font-size="29" font-weight="700" font-family="Consolas, monospace">A</text>
+<text x="107" y="211" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Left</text>
+<rect x="200" y="174" width="65" height="64" rx="12" fill="#50e6ff" stroke="none" opacity="0.17"/>
+<rect x="200" y="174" width="65" height="59" rx="11" fill="#11223e" stroke="#50e6ff" opacity="1"/>
+<text x="232" y="214" fill="#50e6ff" text-anchor="middle" font-size="29" font-weight="700" font-family="Consolas, monospace">S</text>
+<text x="280" y="211" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Down</text>
+<rect x="373" y="174" width="65" height="64" rx="12" fill="#50e6ff" stroke="none" opacity="0.17"/>
+<rect x="373" y="174" width="65" height="59" rx="11" fill="#11223e" stroke="#50e6ff" opacity="1"/>
+<text x="405" y="214" fill="#50e6ff" text-anchor="middle" font-size="29" font-weight="700" font-family="Consolas, monospace">D</text>
+<text x="453" y="211" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Right</text>
+<rect x="570" y="88" width="65" height="64" rx="12" fill="#ff82d1" stroke="none" opacity="0.17"/>
+<rect x="570" y="88" width="65" height="59" rx="11" fill="#11223e" stroke="#ff82d1" opacity="1"/>
+<text x="602" y="128" fill="#ff82d1" text-anchor="middle" font-size="29" font-weight="700" font-family="Consolas, monospace">Q</text>
+<text x="650" y="125" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Quit</text>
+<rect x="570" y="174" width="65" height="64" rx="12" fill="#ffca70" stroke="none" opacity="0.17"/>
+<rect x="570" y="174" width="65" height="59" rx="11" fill="#11223e" stroke="#ffca70" opacity="1"/>
+<text x="602" y="214" fill="#ffca70" text-anchor="middle" font-size="29" font-weight="700" font-family="Consolas, monospace">R</text>
+<text x="650" y="211" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Retry after game over</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc" font-family="Arial,sans-serif">
+<title id="title">DMA  /  Sending a buffer without polling each byte</title><desc id="desc">CPU setup Source + length then DMA read BRAM address ++ then Wait for TX UART ready then DMA write Fixed UART port. With interrupts enabled, completion reaches the CPU through PLIC source 5.</desc>
+<rect width="1200" height="330" rx="22" fill="#080e24"/>
+<text x="36" y="52" fill="#ff4df3" font-size="30" font-weight="bold" text-anchor="start">DMA  /  Sending a buffer without polling each byte</text>
+<rect x="36" y="84" width="258" height="122" rx="14" fill="#102041" stroke="#ff4df3" stroke-opacity=".7" stroke-width="2"/>
+<text x="165" y="134" fill="#ffffff" font-size="26" font-weight="bold" text-anchor="middle">CPU setup</text>
+<text x="165" y="176" fill="#ff4df3" font-size="21" font-weight="bold" text-anchor="middle">Source + length</text>
+<path d="M294 145h27l-9 -8m9 8l-9 8" fill="none" stroke="#ff4df3" stroke-width="3"/>
+<rect x="326" y="84" width="258" height="122" rx="14" fill="#102041" stroke="#ff4df3" stroke-opacity=".7" stroke-width="2"/>
+<text x="455" y="134" fill="#ffffff" font-size="26" font-weight="bold" text-anchor="middle">DMA read</text>
+<text x="455" y="176" fill="#ff4df3" font-size="21" font-weight="bold" text-anchor="middle">BRAM address ++</text>
+<path d="M584 145h27l-9 -8m9 8l-9 8" fill="none" stroke="#ff4df3" stroke-width="3"/>
+<rect x="616" y="84" width="258" height="122" rx="14" fill="#102041" stroke="#ff4df3" stroke-opacity=".7" stroke-width="2"/>
+<text x="745" y="134" fill="#ffffff" font-size="26" font-weight="bold" text-anchor="middle">Wait for TX</text>
+<text x="745" y="176" fill="#ff4df3" font-size="21" font-weight="bold" text-anchor="middle">UART ready</text>
+<path d="M874 145h27l-9 -8m9 8l-9 8" fill="none" stroke="#ff4df3" stroke-width="3"/>
+<rect x="906" y="84" width="258" height="122" rx="14" fill="#102041" stroke="#ff4df3" stroke-opacity=".7" stroke-width="2"/>
+<text x="1035" y="134" fill="#ffffff" font-size="26" font-weight="bold" text-anchor="middle">DMA write</text>
+<text x="1035" y="176" fill="#ff4df3" font-size="21" font-weight="bold" text-anchor="middle">Fixed UART port</text>
+<path d="M1035 206V248H165V207l-8 10m8 -10l8 10" stroke="#61ff93" stroke-width="3" fill="none"/>
+<circle r="5" fill="#ff4df3"><animateMotion dur="5s" repeatCount="indefinite" path="M36 84H1164"/></circle>
+<circle r="5" fill="#61ff93"><animateMotion dur="5s" repeatCount="indefinite" path="M1035 206V248H165V207"/></circle>
+<text x="600" y="299" fill="#61ff93" font-size="23" font-weight="bold" text-anchor="middle">With interrupts enabled, completion reaches the CPU through PLIC source 5.</text>
+</svg>

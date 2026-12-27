@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc" font-family="Arial,sans-serif">
+<title id="title">QSPI  /  What happens at reset</title><desc id="desc">Boot ROM Read RVF1 header then Copy to BRAM 0x0000_4000 then Check CRC-32 Verify payload then Start firmware Jump to entry. If validation fails, the Boot ROM waits for a firmware upload over UART.</desc>
+<rect width="1200" height="330" rx="22" fill="#080e24"/>
+<text x="36" y="52" fill="#61ff93" font-size="30" font-weight="bold" text-anchor="start">QSPI  /  What happens at reset</text>
+<rect x="36" y="84" width="258" height="122" rx="14" fill="#102041" stroke="#61ff93" stroke-opacity=".7" stroke-width="2"/>
+<text x="165" y="134" fill="#ffffff" font-size="26" font-weight="bold" text-anchor="middle">Boot ROM</text>
+<text x="165" y="176" fill="#61ff93" font-size="21" font-weight="bold" text-anchor="middle">Read RVF1 header</text>
+<path d="M294 145h27l-9 -8m9 8l-9 8" fill="none" stroke="#61ff93" stroke-width="3"/>
+<rect x="326" y="84" width="258" height="122" rx="14" fill="#102041" stroke="#61ff93" stroke-opacity=".7" stroke-width="2"/>
+<text x="455" y="134" fill="#ffffff" font-size="26" font-weight="bold" text-anchor="middle">Copy to BRAM</text>
+<text x="455" y="176" fill="#61ff93" font-size="21" font-weight="bold" text-anchor="middle">0x0000_4000</text>
+<path d="M584 145h27l-9 -8m9 8l-9 8" fill="none" stroke="#61ff93" stroke-width="3"/>
+<rect x="616" y="84" width="258" height="122" rx="14" fill="#102041" stroke="#61ff93" stroke-opacity=".7" stroke-width="2"/>
+<text x="745" y="134" fill="#ffffff" font-size="26" font-weight="bold" text-anchor="middle">Check CRC-32</text>
+<text x="745" y="176" fill="#61ff93" font-size="21" font-weight="bold" text-anchor="middle">Verify payload</text>
+<path d="M874 145h27l-9 -8m9 8l-9 8" fill="none" stroke="#61ff93" stroke-width="3"/>
+<rect x="906" y="84" width="258" height="122" rx="14" fill="#102041" stroke="#61ff93" stroke-opacity=".7" stroke-width="2"/>
+<text x="1035" y="134" fill="#ffffff" font-size="26" font-weight="bold" text-anchor="middle">Start firmware</text>
+<text x="1035" y="176" fill="#61ff93" font-size="21" font-weight="bold" text-anchor="middle">Jump to entry</text>
+<path d="M745 206V248H165V207l-8 10m8 -10l8 10" stroke="#ffb763" stroke-width="3" fill="none"/>
+<circle r="5" fill="#61ff93"><animateMotion dur="5s" repeatCount="indefinite" path="M36 84H1164"/></circle>
+<circle r="5" fill="#ffb763"><animateMotion dur="5s" repeatCount="indefinite" path="M745 206V248H165V207"/></circle>
+<text x="600" y="299" fill="#ffb763" font-size="23" font-weight="bold" text-anchor="middle">If validation fails, the Boot ROM waits for a firmware upload over UART.</text>
+</svg>

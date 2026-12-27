@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 380" font-family="Arial,sans-serif" text-anchor="middle"><rect width="1120" height="380" rx="22" fill="#081625"/>
+<text x="42" y="69" fill="#55edc7" text-anchor="start" font-size="24" font-weight="bold">SNAKE   /   FIRMWARE BOOT</text>
+<rect x="42" y="92" width="235" height="81" rx="12" fill="#142d45"/><text x="159" y="142" font-size="28" fill="white">QSPI flash</text>
+<path d="M282 132h20l-8 -8m8 8l-8 8" fill="none" stroke="#55edc7" stroke-width="3"/>
+<rect x="309" y="92" width="235" height="81" rx="12" fill="#142d45"/><text x="426" y="142" font-size="28" fill="white">Bootloader</text>
+<path d="M549 132h20l-8 -8m8 8l-8 8" fill="none" stroke="#55edc7" stroke-width="3"/>
+<rect x="576" y="92" width="235" height="81" rx="12" fill="#142d45"/><text x="693" y="142" font-size="28" fill="white">BRAM</text>
+<path d="M816 132h20l-8 -8m8 8l-8 8" fill="none" stroke="#55edc7" stroke-width="3"/>
+<rect x="843" y="92" width="235" height="81" rx="12" fill="#142d45"/><text x="960" y="142" font-size="28" fill="white">Terminal</text>
+<text x="42" y="231" fill="#ffb763" text-anchor="start" font-size="24" font-weight="bold">DOOM   /   FRAME DELIVERY</text>
+<rect x="42" y="254" width="235" height="81" rx="12" fill="#142d45"/><text x="159" y="304" font-size="28" fill="white">DDR3</text>
+<path d="M282 294h20l-8 -8m8 8l-8 8" fill="none" stroke="#ffb763" stroke-width="3"/>
+<rect x="309" y="254" width="235" height="81" rx="12" fill="#142d45"/><text x="426" y="304" font-size="28" fill="white">RV32IM</text>
+<path d="M549 294h20l-8 -8m8 8l-8 8" fill="none" stroke="#ffb763" stroke-width="3"/>
+<rect x="576" y="254" width="235" height="81" rx="12" fill="#142d45"/><text x="693" y="304" font-size="28" fill="white">USB-UART</text>
+<path d="M816 294h20l-8 -8m8 8l-8 8" fill="none" stroke="#ffb763" stroke-width="3"/>
+<rect x="843" y="254" width="235" height="81" rx="12" fill="#142d45"/><text x="960" y="304" font-size="28" fill="white">Python viewer</text>
+</svg>

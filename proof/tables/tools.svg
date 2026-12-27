@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="529" viewBox="0 0 960 529" role="img" aria-labelledby="title desc">
+<title id="title">Toolchain by task</title>
+<desc id="desc">SystemVerilog / CPU, SoC, UART, BRAM RTL. Vivado 2020.2 / Verified AMD Spartan-7 synthesis, implementation and bitstream flow. Quartus Prime / Intel FPGA porting target. Radiant / Diamond / Lattice FPGA porting target. Libero SoC / Microchip FPGA integration path. Yosys + nextpnr / Open-source synthesis and place-and-route path. Arty S7-50 / Hardware-verified reference board. riscv-none-elf-gcc / Bare-metal firmware build. Icarus Verilog / VVP / Simulation. PuTTY / UART terminal. SymbiYosys + riscv-formal / Formal verification of the FPGA core. riscv-tests / Official ISA compliance suites. Python / Reference models (FPU, vector) and test runners</desc>
+<defs><linearGradient id="head" x2="1" y2="0"><stop stop-color="#50e6ff" stop-opacity=".18"/><stop offset="1" stop-color="#09152b" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="527" rx="18" fill="#09152b" stroke="#283f60" opacity="1"/>
+<rect x="2" y="2" width="956" height="66" rx="16" fill="url(#head)" stroke="none" opacity="1"/>
+<path d="M27 66H933" fill="none" stroke="#283f60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29 19v5m0 20v5" fill="none" stroke="#50e6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 25h5m20 0h5" fill="none" stroke="#50e6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 19v5m0 20v5" fill="none" stroke="#50e6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 34h5m20 0h5" fill="none" stroke="#50e6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 19v5m0 20v5" fill="none" stroke="#50e6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 43h5m20 0h5" fill="none" stroke="#50e6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="26" y="22" width="24" height="24" rx="4" fill="#09152b" stroke="#50e6ff" opacity="1"/>
+<rect x="33" y="29" width="10" height="10" rx="2" fill="#50e6ff" stroke="none" opacity="1"/>
+<text x="72" y="43" fill="#f6f9ff" text-anchor="start" font-size="27" font-weight="700" font-family="Arial, Helvetica, sans-serif">Toolchain by task</text>
+<text x="930" y="41" fill="#50e6ff" text-anchor="end" font-size="19" font-weight="700" font-family="Consolas, monospace">DESIGN   /   TEST   /   PORT</text>
+<rect x="20" y="82" width="300" height="426" rx="10" fill="#11223e" stroke="none" opacity="1"/>
+<text x="37" y="119" fill="#50e6ff" text-anchor="start" font-size="22" font-weight="700" font-family="Arial, Helvetica, sans-serif">Design and run</text>
+<path d="M37 138h264" fill="none" stroke="#283f60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="37" y="173" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">SystemVerilog</text>
+<text x="37" y="198" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">CPU and peripheral RTL</text>
+<text x="37" y="245" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Vivado 2020.2</text>
+<text x="37" y="270" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Synthesis and bitstream</text>
+<text x="37" y="317" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Arty S7-50</text>
+<text x="37" y="342" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Hardware reference</text>
+<text x="37" y="389" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">riscv-none-elf-gcc</text>
+<text x="37" y="414" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Bare-metal firmware</text>
+<text x="37" y="461" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">PuTTY</text>
+<text x="37" y="486" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Serial console</text>
+<rect x="330" y="82" width="300" height="426" rx="10" fill="#11223e" stroke="none" opacity="1"/>
+<text x="347" y="119" fill="#5df5ba" text-anchor="start" font-size="22" font-weight="700" font-family="Arial, Helvetica, sans-serif">Verify</text>
+<path d="M347 138h264" fill="none" stroke="#283f60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="347" y="173" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Icarus Verilog / VVP</text>
+<text x="347" y="198" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">RTL simulation</text>
+<text x="347" y="245" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">SymbiYosys</text>
+<text x="347" y="270" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Bounded formal checks</text>
+<text x="347" y="317" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">riscv-formal</text>
+<text x="347" y="342" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Instruction properties</text>
+<text x="347" y="389" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">riscv-tests</text>
+<text x="347" y="414" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">ISA test suites</text>
+<text x="347" y="461" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Python</text>
+<text x="347" y="486" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Reference models and tests</text>
+<rect x="640" y="82" width="300" height="426" rx="10" fill="#11223e" stroke="none" opacity="1"/>
+<text x="657" y="119" fill="#baa2ff" text-anchor="start" font-size="22" font-weight="700" font-family="Arial, Helvetica, sans-serif">Porting options</text>
+<path d="M657 138h264" fill="none" stroke="#283f60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="657" y="173" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Quartus Prime</text>
+<text x="657" y="198" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Intel FPGA</text>
+<text x="657" y="245" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Radiant / Diamond</text>
+<text x="657" y="270" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Lattice FPGA</text>
+<text x="657" y="317" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Libero SoC</text>
+<text x="657" y="342" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Microchip FPGA</text>
+<text x="657" y="389" fill="#f6f9ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Yosys + nextpnr</text>
+<text x="657" y="414" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Synthesis and routing</text>
+</svg>

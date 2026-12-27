@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="337" viewBox="0 0 960 337" role="img" aria-labelledby="title desc">
+<title id="title">PuTTY for Snake and Hello World</title>
+<desc id="desc">Connection / Serial. Port / COM4. Speed / 115200. Data / 8 bits. Parity / None. Stop bits / 1. Flow control / None. Local echo / Force off. Local line editing / Force off. Window size / 80 x 25 or larger</desc>
+<defs><linearGradient id="head" x2="1" y2="0"><stop stop-color="#5df5ba" stop-opacity=".18"/><stop offset="1" stop-color="#09152b" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="335" rx="18" fill="#09152b" stroke="#283f60" opacity="1"/>
+<rect x="2" y="2" width="956" height="66" rx="16" fill="url(#head)" stroke="none" opacity="1"/>
+<path d="M27 66H933" fill="none" stroke="#283f60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29 19v5m0 20v5" fill="none" stroke="#5df5ba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 25h5m20 0h5" fill="none" stroke="#5df5ba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 19v5m0 20v5" fill="none" stroke="#5df5ba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 34h5m20 0h5" fill="none" stroke="#5df5ba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 19v5m0 20v5" fill="none" stroke="#5df5ba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 43h5m20 0h5" fill="none" stroke="#5df5ba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="26" y="22" width="24" height="24" rx="4" fill="#09152b" stroke="#5df5ba" opacity="1"/>
+<rect x="33" y="29" width="10" height="10" rx="2" fill="#5df5ba" stroke="none" opacity="1"/>
+<text x="72" y="43" fill="#f6f9ff" text-anchor="start" font-size="27" font-weight="700" font-family="Arial, Helvetica, sans-serif">PuTTY for Snake and Hello World</text>
+<text x="930" y="41" fill="#5df5ba" text-anchor="end" font-size="19" font-weight="700" font-family="Consolas, monospace">SERIAL CONSOLE</text>
+<rect x="20" y="84" width="455" height="44" rx="10" fill="#11223e" stroke="none" opacity="1"/>
+<text x="38" y="113" fill="#c1d2eb" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Connection</text>
+<text x="455" y="113" fill="#5df5ba" text-anchor="end" font-size="20" font-weight="700" font-family="Consolas, monospace">Serial</text>
+<text x="38" y="160" fill="#c1d2eb" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Port</text>
+<text x="455" y="160" fill="#5df5ba" text-anchor="end" font-size="20" font-weight="700" font-family="Consolas, monospace">COM4</text>
+<rect x="20" y="178" width="455" height="44" rx="10" fill="#11223e" stroke="none" opacity="1"/>
+<text x="38" y="207" fill="#c1d2eb" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Speed</text>
+<text x="455" y="207" fill="#5df5ba" text-anchor="end" font-size="20" font-weight="700" font-family="Consolas, monospace">115200</text>
+<text x="38" y="254" fill="#c1d2eb" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Data</text>
+<text x="455" y="254" fill="#5df5ba" text-anchor="end" font-size="20" font-weight="700" font-family="Consolas, monospace">8 bits</text>
+<rect x="20" y="272" width="455" height="44" rx="10" fill="#11223e" stroke="none" opacity="1"/>
+<text x="38" y="301" fill="#c1d2eb" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Parity</text>
+<text x="455" y="301" fill="#5df5ba" text-anchor="end" font-size="20" font-weight="700" font-family="Consolas, monospace">None</text>
+<rect x="485" y="84" width="455" height="44" rx="10" fill="#11223e" stroke="none" opacity="1"/>
+<text x="503" y="113" fill="#c1d2eb" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Stop bits</text>
+<text x="920" y="113" fill="#50e6ff" text-anchor="end" font-size="20" font-weight="700" font-family="Consolas, monospace">1</text>
+<text x="503" y="160" fill="#c1d2eb" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Flow control</text>
+<text x="920" y="160" fill="#50e6ff" text-anchor="end" font-size="20" font-weight="700" font-family="Consolas, monospace">None</text>
+<rect x="485" y="178" width="455" height="44" rx="10" fill="#11223e" stroke="none" opacity="1"/>
+<text x="503" y="207" fill="#c1d2eb" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Local echo</text>
+<text x="920" y="207" fill="#50e6ff" text-anchor="end" font-size="20" font-weight="700" font-family="Consolas, monospace">Force off</text>
+<text x="503" y="254" fill="#c1d2eb" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Local line editing</text>
+<text x="920" y="254" fill="#50e6ff" text-anchor="end" font-size="20" font-weight="700" font-family="Consolas, monospace">Force off</text>
+<rect x="485" y="272" width="455" height="44" rx="10" fill="#11223e" stroke="none" opacity="1"/>
+<text x="503" y="301" fill="#c1d2eb" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Window size</text>
+<text x="920" y="301" fill="#50e6ff" text-anchor="end" font-size="20" font-weight="700" font-family="Consolas, monospace">80 x 25 or larger</text>
+</svg>

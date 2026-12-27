@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="365" viewBox="0 0 960 365" role="img" aria-labelledby="title desc">
+<title id="title">One instruction through the pipeline</title>
+<desc id="desc">IF / Fetch instruction from BRAM using the program counter. ID / Decode opcode, read registers, generate immediates, detect hazards. EX / ALU operations, branch resolution, jump target generation, mul/div issue. MEM / Data memory and memory-mapped peripheral access. WB / Register file writeback and retirement</desc>
+<defs><linearGradient id="head" x2="1" y2="0"><stop stop-color="#baa2ff" stop-opacity=".18"/><stop offset="1" stop-color="#09152b" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="363" rx="18" fill="#09152b" stroke="#283f60" opacity="1"/>
+<rect x="2" y="2" width="956" height="66" rx="16" fill="url(#head)" stroke="none" opacity="1"/>
+<path d="M27 66H933" fill="none" stroke="#283f60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29 19v5m0 20v5" fill="none" stroke="#baa2ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 25h5m20 0h5" fill="none" stroke="#baa2ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 19v5m0 20v5" fill="none" stroke="#baa2ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 34h5m20 0h5" fill="none" stroke="#baa2ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 19v5m0 20v5" fill="none" stroke="#baa2ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 43h5m20 0h5" fill="none" stroke="#baa2ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="26" y="22" width="24" height="24" rx="4" fill="#09152b" stroke="#baa2ff" opacity="1"/>
+<rect x="33" y="29" width="10" height="10" rx="2" fill="#baa2ff" stroke="none" opacity="1"/>
+<text x="72" y="43" fill="#f6f9ff" text-anchor="start" font-size="27" font-weight="700" font-family="Arial, Helvetica, sans-serif">One instruction through the pipeline</text>
+<text x="930" y="41" fill="#baa2ff" text-anchor="end" font-size="19" font-weight="700" font-family="Consolas, monospace">RV32IM</text>
+<path d="M73 114v31" fill="none" stroke="#283f60" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="30" y="88" width="86" height="32" rx="8" fill="#50e6ff" stroke="none" opacity="0.11"/>
+<text x="73.0" y="111" fill="#50e6ff" text-anchor="middle" font-size="18" font-weight="700" font-family="Arial, Helvetica, sans-serif">IF</text>
+<text x="134" y="112" fill="#50e6ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Fetch</text>
+<text x="272" y="112" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Fetch instruction from BRAM using the program counter</text>
+<path d="M73 167v31" fill="none" stroke="#283f60" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="30" y="141" width="86" height="32" rx="8" fill="#5df5ba" stroke="none" opacity="0.11"/>
+<text x="73.0" y="164" fill="#5df5ba" text-anchor="middle" font-size="18" font-weight="700" font-family="Arial, Helvetica, sans-serif">ID</text>
+<text x="134" y="165" fill="#5df5ba" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Decode</text>
+<text x="272" y="165" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Decode opcode, read registers, generate immediates, detect hazards</text>
+<path d="M73 220v31" fill="none" stroke="#283f60" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="30" y="194" width="86" height="32" rx="8" fill="#baa2ff" stroke="none" opacity="0.11"/>
+<text x="73.0" y="217" fill="#baa2ff" text-anchor="middle" font-size="18" font-weight="700" font-family="Arial, Helvetica, sans-serif">EX</text>
+<text x="134" y="218" fill="#baa2ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Execute</text>
+<text x="272" y="218" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">ALU operations, branch resolution, jump target generation, mul/div issue</text>
+<path d="M73 273v31" fill="none" stroke="#283f60" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="30" y="247" width="86" height="32" rx="8" fill="#ffca70" stroke="none" opacity="0.11"/>
+<text x="73.0" y="270" fill="#ffca70" text-anchor="middle" font-size="18" font-weight="700" font-family="Arial, Helvetica, sans-serif">MEM</text>
+<text x="134" y="271" fill="#ffca70" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Memory</text>
+<text x="272" y="271" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Data memory and memory-mapped peripheral access</text>
+<rect x="30" y="300" width="86" height="32" rx="8" fill="#ff82d1" stroke="none" opacity="0.11"/>
+<text x="73.0" y="323" fill="#ff82d1" text-anchor="middle" font-size="18" font-weight="700" font-family="Arial, Helvetica, sans-serif">WB</text>
+<text x="134" y="324" fill="#ff82d1" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Writeback</text>
+<text x="272" y="324" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Register file writeback and retirement</text>
+</svg>

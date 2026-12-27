@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="537" viewBox="0 0 960 537" role="img" aria-labelledby="title desc">
+<title id="title">Verification results</title>
+<desc id="desc">Directed + unit testbenches / make regress / 26/26 pass (incl. PMP, S-mode delegation, unaligned BRAM, 43,013 FPU and 12,200 vector vectors). UART loopback + collision / UART testbench / 20/20 bytes pass, including simultaneous receive/read. UART bootloader / tb_bootloader.sv / Upload, CRC-32 verification, FENCE.I, jump and APP:OK pass. QSPI Boot ROM / tb_qspi_boot.sv / Valid copy/boot, corrupt-image rejection, blocked unsafe jump, and UART recovery pass. CLINT + PLIC / Directed unit and SoC-map testbenches / msip, mtimecmp, priority, threshold, claim/complete, and CPU mip delivery pass. DMA controller / Unit + full SoC integration testbenches / Tail widths, fixed/incrementing addresses, backpressure, errors, BRAM copy, UART streaming, and PLIC ID 5 pass. Transaction bus + TCM / make -C riscv_processor_cpu/phase8/tb all / Variable-latency CPU/DMA/PTW traffic passes; QSPI boot proves fast BRAM copy and coherent execution. Portable FPGA wrapper / make -C riscv_processor_cpu/phase8/tb portable / Non-Xilinx elaboration plus 20 MHz reset, UART-divider and CPU-execution checks pass. Official riscv-tests (ISA compliance) / make compliance / FPGA 66/66, research 77/77, FPGA + FPU 11/11; 154/154 total, zero N/A. riscv-formal (formal, FPGA core) / make formal / 52/52 checks pass. Timing closure (Vivado, 25 MHz) / — / Transaction-bus + TCM build: WNS +2.828 ns, WHS +0.021 ns, 0 failing endpoints. FPGA bitstream / Vivado 2020.2 / Synthesis, placement, routing and write_bitstream complete with 0 errors. On the board / — / QSPI flash programmed and verified; FPGA configured; persistent Snake boot running on Arty S7-50</desc>
+<defs><linearGradient id="head" x2="1" y2="0"><stop stop-color="#5df5ba" stop-opacity=".18"/><stop offset="1" stop-color="#09152b" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="535" rx="18" fill="#09152b" stroke="#283f60" opacity="1"/>
+<rect x="2" y="2" width="956" height="66" rx="16" fill="url(#head)" stroke="none" opacity="1"/>
+<path d="M27 66H933" fill="none" stroke="#283f60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29 19v5m0 20v5" fill="none" stroke="#5df5ba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 25h5m20 0h5" fill="none" stroke="#5df5ba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 19v5m0 20v5" fill="none" stroke="#5df5ba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 34h5m20 0h5" fill="none" stroke="#5df5ba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 19v5m0 20v5" fill="none" stroke="#5df5ba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 43h5m20 0h5" fill="none" stroke="#5df5ba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="26" y="22" width="24" height="24" rx="4" fill="#09152b" stroke="#5df5ba" opacity="1"/>
+<rect x="33" y="29" width="10" height="10" rx="2" fill="#5df5ba" stroke="none" opacity="1"/>
+<text x="72" y="43" fill="#f6f9ff" text-anchor="start" font-size="27" font-weight="700" font-family="Arial, Helvetica, sans-serif">Verification results</text>
+<text x="930" y="41" fill="#5df5ba" text-anchor="end" font-size="19" font-weight="700" font-family="Consolas, monospace">SIMULATION   /   FPGA</text>
+<rect x="20" y="84" width="224" height="104" rx="10" fill="#11223e" stroke="none" opacity="1"/>
+<text x="132" y="129" fill="#50e6ff" text-anchor="middle" font-size="30" font-weight="700" font-family="Arial, Helvetica, sans-serif">26 / 26</text>
+<text x="132" y="166" fill="#f6f9ff" text-anchor="middle" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Directed tests</text>
+<rect x="252" y="84" width="224" height="104" rx="10" fill="#11223e" stroke="none" opacity="1"/>
+<text x="364" y="129" fill="#5df5ba" text-anchor="middle" font-size="30" font-weight="700" font-family="Arial, Helvetica, sans-serif">154 / 154</text>
+<text x="364" y="166" fill="#f6f9ff" text-anchor="middle" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">ISA tests</text>
+<rect x="484" y="84" width="224" height="104" rx="10" fill="#11223e" stroke="none" opacity="1"/>
+<text x="596" y="129" fill="#baa2ff" text-anchor="middle" font-size="30" font-weight="700" font-family="Arial, Helvetica, sans-serif">52 / 52</text>
+<text x="596" y="166" fill="#f6f9ff" text-anchor="middle" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Formal checks</text>
+<rect x="716" y="84" width="224" height="104" rx="10" fill="#11223e" stroke="none" opacity="1"/>
+<text x="828" y="129" fill="#ffca70" text-anchor="middle" font-size="30" font-weight="700" font-family="Arial, Helvetica, sans-serif">20 / 20</text>
+<text x="828" y="166" fill="#f6f9ff" text-anchor="middle" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">UART bytes</text>
+<rect x="18" y="207" width="924" height="48" rx="8" fill="#11223e" stroke="none" opacity="1"/>
+<rect x="24" y="217" width="4" height="28" rx="2" fill="#50e6ff" stroke="none" opacity="1"/>
+<text x="42" y="238" fill="#50e6ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">ISA configurations</text>
+<text x="335" y="238" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">66 FPGA  ·  77 research  ·  11 FPGA with FPU</text>
+<rect x="24" y="268" width="4" height="28" rx="2" fill="#5df5ba" stroke="none" opacity="1"/>
+<text x="42" y="289" fill="#5df5ba" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Bounded formal checks</text>
+<text x="335" y="289" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">FPGA core, 10 to 30 cycles after reset</text>
+<rect x="18" y="309" width="924" height="48" rx="8" fill="#11223e" stroke="none" opacity="1"/>
+<rect x="24" y="319" width="4" height="28" rx="2" fill="#baa2ff" stroke="none" opacity="1"/>
+<text x="42" y="340" fill="#baa2ff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Arithmetic test vectors</text>
+<text x="335" y="340" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">43,013 floating-point and 12,200 vector cases</text>
+<rect x="24" y="370" width="4" height="28" rx="2" fill="#ffca70" stroke="none" opacity="1"/>
+<text x="42" y="391" fill="#ffca70" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Peripheral tests</text>
+<text x="335" y="391" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">UART collisions, DMA, CLINT and PLIC delivery</text>
+<rect x="18" y="411" width="924" height="48" rx="8" fill="#11223e" stroke="none" opacity="1"/>
+<rect x="24" y="421" width="4" height="28" rx="2" fill="#ff82d1" stroke="none" opacity="1"/>
+<text x="42" y="442" fill="#ff82d1" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">System tests</text>
+<text x="335" y="442" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Bus stalls, portable wrapper, boot and recovery</text>
+<rect x="24" y="472" width="4" height="28" rx="2" fill="#87baff" stroke="none" opacity="1"/>
+<text x="42" y="493" fill="#87baff" text-anchor="start" font-size="20" font-weight="700" font-family="Arial, Helvetica, sans-serif">Arty S7-50</text>
+<text x="335" y="493" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Timing met, bitstream built and Snake booted from flash</text>
+</svg>

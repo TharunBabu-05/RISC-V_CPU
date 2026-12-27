@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="658" viewBox="0 0 960 658" role="img" aria-labelledby="title desc">
+<title id="title">From RTL to the board</title>
+<desc id="desc">RV32I base integer ISA / ✅ / Arithmetic, branches, loads/stores, jumps, immediates. 5-stage pipeline / ✅ / IF, ID, EX, MEM, WB. Hazard handling / ✅ / Load-use stalls plus forwarding paths. M extension hardware / ✅ / Multi-cycle mul (3 cycles) and iterative div/rem (34 cycles) unit. FPGA timing closure / ✅ / Transaction-bus + TCM build meets 25 MHz timing: WNS +2.828 ns, WHS +0.021 ns, 0 failing endpoints. CSR / exception infrastructure / ✅ / M/S/U privilege, delegated traps, MRET/SRET, vectored trap delivery, 64-bit counters. Physical Memory Protection / ✅ / Four PMP entries with OFF/TOR/NA4/NAPOT matching and lock enforcement. FPGA SoC integration / ✅ / Arty S7-50 top level with clocking, parity-banked I/D TCM, transaction fabric, UART, CLINT, PLIC, DMA, QSPI and LEDs. FPGA portability / ✅ RTL / Vendor-neutral soc_core, generic wrapper, parameterized clock/UART/memory, multi-vendor BRAM hints, source manifest and 20 MHz portability regression. Hardware interrupts / ✅ / 64-bit mtime/mtimecmp, machine software IRQ, and 5-source priority/claim controller. DMA controller / ✅ FPGA / Bus-mastered 8/16/32-bit memory copies, UART flow control, progress/error status, PLIC completion IRQ and CPU-TCM arbitration. Transaction bus / ✅ FPGA / Four-master valid/ready fabric for CPU, DMA and MMU PTW with backpressure, errors and AXI-Lite bridge. Fast local memory / ✅ FPGA / Dedicated one-cycle instruction Port A and CPU-priority data Port B restore original five-stage throughput. UART bring-up / ✅ / Hello + keyboard echo verified; simultaneous RX/read collision regression passes. UART bootloader / ✅ / CRC-32 checked application uploads to 0x0000_4000 without FPGA re-synthesis. QSPI flash boot / ✅ / Persistent RVF1 image, CRC-checked RAM copy, automatic start, and UART recovery verified on FPGA. C firmware support / ✅ / startup.S, linker script, UART driver, aligned and cross-word byte/halfword/word accesses. Cache hierarchy / ✅ / Research core has L1 I/D plus L2; separate DDR FPGA profile has 8 KiB I/D caches with refill and coherent ordered writes. DDR throughput profile / ✅ board-tested / Separate Arty S7 DDR3/MIG bitstream: 8 KiB I-cache, 8 KiB D-cache, restricted dual issue and an ordered four-entry write buffer. DOOM graphical output / ✅ board-tested / Python RGB332/RVF2 viewer over onboard UART at 921600 baud; measured profiles and resolution limits are described above. Snake firmware / ✅ / Playable in PuTTY using W/A/S/D, Q, R. ISA compliance (riscv-tests) / ✅ / All applicable official tests pass: 66/66 FPGA, 77/77 research, 11/11 FPGA + FPU; zero N/A. Formal verification (riscv-formal) / ✅ / 52/52 checks pass on the FPGA core: every RV32IM instruction proven against the ISA model. F extension / RVV subset / ✅ / IEEE-754 RV32F unit and RVV 1.0 integer subset in the research core (not in the FPGA build)</desc>
+<defs><linearGradient id="head" x2="1" y2="0"><stop stop-color="#5df5ba" stop-opacity=".18"/><stop offset="1" stop-color="#09152b" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="656" rx="18" fill="#09152b" stroke="#283f60" opacity="1"/>
+<rect x="2" y="2" width="956" height="66" rx="16" fill="url(#head)" stroke="none" opacity="1"/>
+<path d="M27 66H933" fill="none" stroke="#283f60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29 19v5m0 20v5" fill="none" stroke="#5df5ba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 25h5m20 0h5" fill="none" stroke="#5df5ba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 19v5m0 20v5" fill="none" stroke="#5df5ba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 34h5m20 0h5" fill="none" stroke="#5df5ba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 19v5m0 20v5" fill="none" stroke="#5df5ba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 43h5m20 0h5" fill="none" stroke="#5df5ba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="26" y="22" width="24" height="24" rx="4" fill="#09152b" stroke="#5df5ba" opacity="1"/>
+<rect x="33" y="29" width="10" height="10" rx="2" fill="#5df5ba" stroke="none" opacity="1"/>
+<text x="72" y="43" fill="#f6f9ff" text-anchor="start" font-size="27" font-weight="700" font-family="Arial, Helvetica, sans-serif">From RTL to the board</text>
+<text x="930" y="41" fill="#5df5ba" text-anchor="end" font-size="19" font-weight="700" font-family="Consolas, monospace">IMPLEMENTED FEATURES</text>
+<rect x="20" y="83" width="455" height="155" rx="12" fill="#11223e" stroke="none" opacity="1"/>
+<text x="40" y="118" fill="#50e6ff" text-anchor="start" font-size="23" font-weight="700" font-family="Arial, Helvetica, sans-serif">RV32IM pipeline</text>
+<path d="M41 147l4 4 8 -10" fill="none" stroke="#50e6ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="67" y="153" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Five stages with forwarding</text>
+<path d="M41 178l4 4 8 -10" fill="none" stroke="#50e6ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="67" y="184" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Load-use stalls and branch prediction</text>
+<path d="M41 209l4 4 8 -10" fill="none" stroke="#50e6ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="67" y="215" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Multiply in 3 cycles, divide in 34</text>
+<rect x="485" y="83" width="455" height="155" rx="12" fill="#11223e" stroke="none" opacity="1"/>
+<text x="505" y="118" fill="#5df5ba" text-anchor="start" font-size="23" font-weight="700" font-family="Arial, Helvetica, sans-serif">Privilege and protection</text>
+<path d="M506 147l4 4 8 -10" fill="none" stroke="#5df5ba" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="532" y="153" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">M / S / U modes and delegated traps</text>
+<path d="M506 178l4 4 8 -10" fill="none" stroke="#5df5ba" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="532" y="184" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Four PMP entries and 64-bit counters</text>
+<path d="M506 209l4 4 8 -10" fill="none" stroke="#5df5ba" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="532" y="215" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Timer, software and external interrupts</text>
+<rect x="20" y="249" width="455" height="155" rx="12" fill="#11223e" stroke="none" opacity="1"/>
+<text x="40" y="284" fill="#baa2ff" text-anchor="start" font-size="23" font-weight="700" font-family="Arial, Helvetica, sans-serif">SoC and memory</text>
+<path d="M41 313l4 4 8 -10" fill="none" stroke="#baa2ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="67" y="319" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Single-cycle instruction and data RAM</text>
+<path d="M41 344l4 4 8 -10" fill="none" stroke="#baa2ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="67" y="350" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Four bus masters and AXI-Lite bridge</text>
+<path d="M41 375l4 4 8 -10" fill="none" stroke="#baa2ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="67" y="381" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">DMA with UART flow control and IRQs</text>
+<rect x="485" y="249" width="455" height="155" rx="12" fill="#11223e" stroke="none" opacity="1"/>
+<text x="505" y="284" fill="#ffca70" text-anchor="start" font-size="23" font-weight="700" font-family="Arial, Helvetica, sans-serif">Boot and firmware</text>
+<path d="M506 313l4 4 8 -10" fill="none" stroke="#ffca70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="532" y="319" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">QSPI startup with CRC-32 verification</text>
+<path d="M506 344l4 4 8 -10" fill="none" stroke="#ffca70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="532" y="350" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">UART recovery and firmware updates</text>
+<path d="M506 375l4 4 8 -10" fill="none" stroke="#ffca70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="532" y="381" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Bare-metal C, key echo and Snake</text>
+<rect x="20" y="415" width="455" height="155" rx="12" fill="#11223e" stroke="none" opacity="1"/>
+<text x="40" y="450" fill="#ff82d1" text-anchor="start" font-size="23" font-weight="700" font-family="Arial, Helvetica, sans-serif">DDR3 build on Arty S7</text>
+<path d="M41 479l4 4 8 -10" fill="none" stroke="#ff82d1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="67" y="485" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">8 KiB I-cache and 8 KiB D-cache</text>
+<path d="M41 510l4 4 8 -10" fill="none" stroke="#ff82d1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="67" y="516" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Restricted dual issue and buffered writes</text>
+<path d="M41 541l4 4 8 -10" fill="none" stroke="#ff82d1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="67" y="547" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">DOOM over UART to a Python viewer</text>
+<rect x="485" y="415" width="455" height="155" rx="12" fill="#11223e" stroke="none" opacity="1"/>
+<text x="505" y="450" fill="#87baff" text-anchor="start" font-size="23" font-weight="700" font-family="Arial, Helvetica, sans-serif">Research core in simulation</text>
+<path d="M506 479l4 4 8 -10" fill="none" stroke="#87baff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="532" y="485" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Single-precision floating point</text>
+<path d="M506 510l4 4 8 -10" fill="none" stroke="#87baff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="532" y="516" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">RVV 1.0 integer subset</text>
+<path d="M506 541l4 4 8 -10" fill="none" stroke="#87baff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="532" y="547" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">L1 instruction and data caches plus L2</text>
+<text x="480" y="630" fill="#5df5ba" text-anchor="middle" font-size="19" font-weight="700" font-family="Arial, Helvetica, sans-serif">154 ISA tests across three configurations   •   52 bounded formal checks on the FPGA core</text>
+</svg>

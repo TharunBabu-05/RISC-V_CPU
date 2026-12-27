@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="493" viewBox="0 0 960 493" role="img" aria-labelledby="title desc">
+<title id="title">Portable SoC defaults</title>
+<desc id="desc">CLK_FREQ_HZ / 25_000_000 / Real SoC clock and UART timing calculation. UART_BAUD / 115_200 / Serial-console baud rate. BRAM_SIZE_BYTES / 65_536 / Inferred unified instruction/data memory size. FIRMWARE_FILE / firmware.vmem / Power-on BRAM initialization image. FAST_LOCAL_IMEM / 1 / One-cycle BRAM instruction TCM instead of transactional fetch. FAST_LOCAL_DMEM / 1 / One-cycle BRAM data TCM; MMIO/external accesses remain transactional. PORTABLE_BUILD / Defined by the new project / Removes Xilinx-only clk_wiz_0 and STARTUPE2 dependencies</desc>
+<defs><linearGradient id="head" x2="1" y2="0"><stop stop-color="#ffca70" stop-opacity=".18"/><stop offset="1" stop-color="#09152b" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="491" rx="18" fill="#09152b" stroke="#283f60" opacity="1"/>
+<rect x="2" y="2" width="956" height="66" rx="16" fill="url(#head)" stroke="none" opacity="1"/>
+<path d="M27 66H933" fill="none" stroke="#283f60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29 19v5m0 20v5" fill="none" stroke="#ffca70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 25h5m20 0h5" fill="none" stroke="#ffca70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 19v5m0 20v5" fill="none" stroke="#ffca70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 34h5m20 0h5" fill="none" stroke="#ffca70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 19v5m0 20v5" fill="none" stroke="#ffca70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 43h5m20 0h5" fill="none" stroke="#ffca70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="26" y="22" width="24" height="24" rx="4" fill="#09152b" stroke="#ffca70" opacity="1"/>
+<rect x="33" y="29" width="10" height="10" rx="2" fill="#ffca70" stroke="none" opacity="1"/>
+<text x="72" y="43" fill="#f6f9ff" text-anchor="start" font-size="27" font-weight="700" font-family="Arial, Helvetica, sans-serif">Portable SoC defaults</text>
+<text x="930" y="41" fill="#ffca70" text-anchor="end" font-size="19" font-weight="700" font-family="Consolas, monospace">BUILD PARAMETERS</text>
+<text x="42" y="99" fill="#9bb1cf" text-anchor="start" font-size="16" font-weight="700" font-family="Arial, Helvetica, sans-serif">PARAMETER</text>
+<text x="283" y="99" fill="#9bb1cf" text-anchor="start" font-size="16" font-weight="700" font-family="Arial, Helvetica, sans-serif">DEFAULT</text>
+<text x="473" y="99" fill="#9bb1cf" text-anchor="start" font-size="16" font-weight="700" font-family="Arial, Helvetica, sans-serif">FUNCTION</text>
+<rect x="18" y="115" width="924" height="48" rx="8" fill="#11223e" stroke="none" opacity="1"/>
+<rect x="24" y="125" width="4" height="28" rx="2" fill="#50e6ff" stroke="none" opacity="1"/>
+<text x="42" y="146" fill="#50e6ff" text-anchor="start" font-size="20" font-weight="700" font-family="Consolas, monospace">CLK_FREQ_HZ</text>
+<text x="283" y="146" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="700" font-family="Consolas, monospace">25_000_000</text>
+<text x="473" y="146" fill="#c1d2eb" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Clock and UART timing</text>
+<rect x="24" y="176" width="4" height="28" rx="2" fill="#5df5ba" stroke="none" opacity="1"/>
+<text x="42" y="197" fill="#5df5ba" text-anchor="start" font-size="20" font-weight="700" font-family="Consolas, monospace">UART_BAUD</text>
+<text x="283" y="197" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="700" font-family="Consolas, monospace">115_200</text>
+<text x="473" y="197" fill="#c1d2eb" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Console baud rate</text>
+<rect x="18" y="217" width="924" height="48" rx="8" fill="#11223e" stroke="none" opacity="1"/>
+<rect x="24" y="227" width="4" height="28" rx="2" fill="#baa2ff" stroke="none" opacity="1"/>
+<text x="42" y="248" fill="#baa2ff" text-anchor="start" font-size="20" font-weight="700" font-family="Consolas, monospace">BRAM_SIZE_BYTES</text>
+<text x="283" y="248" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="700" font-family="Consolas, monospace">65_536</text>
+<text x="473" y="248" fill="#c1d2eb" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Unified memory size in bytes</text>
+<rect x="24" y="278" width="4" height="28" rx="2" fill="#ffca70" stroke="none" opacity="1"/>
+<text x="42" y="299" fill="#ffca70" text-anchor="start" font-size="20" font-weight="700" font-family="Consolas, monospace">FIRMWARE_FILE</text>
+<text x="283" y="299" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="700" font-family="Consolas, monospace">firmware.vmem</text>
+<text x="473" y="299" fill="#c1d2eb" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">BRAM initialization image</text>
+<rect x="18" y="319" width="924" height="48" rx="8" fill="#11223e" stroke="none" opacity="1"/>
+<rect x="24" y="329" width="4" height="28" rx="2" fill="#ff82d1" stroke="none" opacity="1"/>
+<text x="42" y="350" fill="#ff82d1" text-anchor="start" font-size="20" font-weight="700" font-family="Consolas, monospace">FAST_LOCAL_IMEM</text>
+<text x="283" y="350" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="700" font-family="Consolas, monospace">1</text>
+<text x="473" y="350" fill="#c1d2eb" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Single-cycle instruction fetch from BRAM</text>
+<rect x="24" y="380" width="4" height="28" rx="2" fill="#87baff" stroke="none" opacity="1"/>
+<text x="42" y="401" fill="#87baff" text-anchor="start" font-size="20" font-weight="700" font-family="Consolas, monospace">FAST_LOCAL_DMEM</text>
+<text x="283" y="401" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="700" font-family="Consolas, monospace">1</text>
+<text x="473" y="401" fill="#c1d2eb" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Single-cycle data access for local BRAM</text>
+<rect x="18" y="421" width="924" height="48" rx="8" fill="#11223e" stroke="none" opacity="1"/>
+<rect x="24" y="431" width="4" height="28" rx="2" fill="#50e6ff" stroke="none" opacity="1"/>
+<text x="42" y="452" fill="#50e6ff" text-anchor="start" font-size="20" font-weight="700" font-family="Consolas, monospace">PORTABLE_BUILD</text>
+<text x="283" y="452" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="700" font-family="Consolas, monospace">Project define</text>
+<text x="473" y="452" fill="#c1d2eb" text-anchor="start" font-size="19" font-weight="400" font-family="Arial, Helvetica, sans-serif">Omit Xilinx clock and startup primitives</text>
+</svg>

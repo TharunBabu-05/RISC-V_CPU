@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="510" viewBox="0 0 960 510" role="img" aria-labelledby="title desc">
+<title id="title">Firmware and build targets</title>
+<desc id="desc">Hello + Echo / hello_asm.S / make hello_program / Hardware bring-up and UART proof. Snake / snake.c / make program / Interactive game on the custom CPU. UART-loaded Snake / snake.c / make app, then make upload PORT=COM4 / CRC-checked update without re-synthesis. QSPI-persistent Snake / snake.c / make flash_image, then make qspi_mcs / Automatic CRC-checked boot after power-on. DDR DOOM / doom_board.c, doom_viewer.py / make ddr_throughput_upload PORT=COM4 UPLOAD_DELAY=0, then make ddr_doom_view PORT=COM4 DDR_BAUD=921600 / DDR-loaded game, RGB332 frames in the Python graphical viewer</desc>
+<defs><linearGradient id="head" x2="1" y2="0"><stop stop-color="#ffca70" stop-opacity=".18"/><stop offset="1" stop-color="#09152b" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="508" rx="18" fill="#09152b" stroke="#283f60" opacity="1"/>
+<rect x="2" y="2" width="956" height="66" rx="16" fill="url(#head)" stroke="none" opacity="1"/>
+<path d="M27 66H933" fill="none" stroke="#283f60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29 19v5m0 20v5" fill="none" stroke="#ffca70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 25h5m20 0h5" fill="none" stroke="#ffca70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 19v5m0 20v5" fill="none" stroke="#ffca70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 34h5m20 0h5" fill="none" stroke="#ffca70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 19v5m0 20v5" fill="none" stroke="#ffca70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 43h5m20 0h5" fill="none" stroke="#ffca70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="26" y="22" width="24" height="24" rx="4" fill="#09152b" stroke="#ffca70" opacity="1"/>
+<rect x="33" y="29" width="10" height="10" rx="2" fill="#ffca70" stroke="none" opacity="1"/>
+<text x="72" y="43" fill="#f6f9ff" text-anchor="start" font-size="27" font-weight="700" font-family="Arial, Helvetica, sans-serif">Firmware and build targets</text>
+<text x="930" y="41" fill="#ffca70" text-anchor="end" font-size="19" font-weight="700" font-family="Consolas, monospace">PHASE 8   /   SOFTWARE</text>
+<rect x="18" y="82" width="924" height="70" rx="8" fill="#11223e" stroke="none" opacity="1"/>
+<rect x="24" y="92" width="4" height="50" rx="2" fill="#50e6ff" stroke="none" opacity="1"/>
+<text x="42" y="111" fill="#50e6ff" text-anchor="start" font-size="21" font-weight="700" font-family="Arial, Helvetica, sans-serif">Hello + Echo</text>
+<text x="327" y="111" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Consolas, monospace">hello_asm.S</text>
+<text x="42" y="138" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="700" font-family="Consolas, monospace">make hello_program</text>
+<rect x="24" y="166" width="4" height="50" rx="2" fill="#5df5ba" stroke="none" opacity="1"/>
+<text x="42" y="185" fill="#5df5ba" text-anchor="start" font-size="21" font-weight="700" font-family="Arial, Helvetica, sans-serif">Snake</text>
+<text x="327" y="185" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Consolas, monospace">snake.c</text>
+<text x="42" y="212" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="700" font-family="Consolas, monospace">make program</text>
+<rect x="18" y="230" width="924" height="70" rx="8" fill="#11223e" stroke="none" opacity="1"/>
+<rect x="24" y="240" width="4" height="50" rx="2" fill="#baa2ff" stroke="none" opacity="1"/>
+<text x="42" y="259" fill="#baa2ff" text-anchor="start" font-size="21" font-weight="700" font-family="Arial, Helvetica, sans-serif">UART-loaded Snake</text>
+<text x="327" y="259" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Consolas, monospace">snake.c</text>
+<text x="42" y="286" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="700" font-family="Consolas, monospace">make app, then make upload PORT=COM4</text>
+<rect x="24" y="314" width="4" height="50" rx="2" fill="#ffca70" stroke="none" opacity="1"/>
+<text x="42" y="333" fill="#ffca70" text-anchor="start" font-size="21" font-weight="700" font-family="Arial, Helvetica, sans-serif">QSPI-persistent Snake</text>
+<text x="327" y="333" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Consolas, monospace">snake.c</text>
+<text x="42" y="360" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="700" font-family="Consolas, monospace">make flash_image, then make qspi_mcs</text>
+<rect x="18" y="378" width="924" height="112" rx="8" fill="#11223e" stroke="none" opacity="1"/>
+<rect x="24" y="388" width="4" height="92" rx="2" fill="#ff82d1" stroke="none" opacity="1"/>
+<text x="42" y="407" fill="#ff82d1" text-anchor="start" font-size="21" font-weight="700" font-family="Arial, Helvetica, sans-serif">DDR DOOM</text>
+<text x="327" y="407" fill="#c1d2eb" text-anchor="start" font-size="18" font-weight="400" font-family="Consolas, monospace">doom_board.c, doom_viewer.py</text>
+<text x="42" y="434" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="700" font-family="Consolas, monospace">make ddr_throughput_upload PORT=COM4 UPLOAD_DELAY=0</text>
+<text x="42" y="467" fill="#f6f9ff" text-anchor="start" font-size="19" font-weight="700" font-family="Consolas, monospace">make ddr_doom_view PORT=COM4 DDR_BAUD=921600</text>
+</svg>
